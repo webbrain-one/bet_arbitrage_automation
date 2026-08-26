@@ -1,3 +1,5 @@
+
+
 ## Bet Arbitrage Automation
 
 This Git repository contains a collection of functions and scripts for automating the process of finding value bets in the betting market. The goal is to identify underpriced bets and send notifications to users to take advantage of these opportunities.
@@ -45,10 +47,10 @@ Return to the root directory:
 cd ..
 ```
 
-Add the lambda_funcao.py file to the existing zip file:
+Add the lambda_Gerador_Dicas.py file to the existing zip file:
 
 ```bash
-zip -g Pacote_Magic_Bet_Lambda_V0.zip lambda_funcao.py
+zip -g Pacote_Magic_Bet_Lambda_V0.zip lambda_Gerador_Dicas.py
 ```
 Upload to the lambda in your account
 
